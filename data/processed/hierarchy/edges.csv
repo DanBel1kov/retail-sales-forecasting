@@ -1,0 +1,8 @@
+Родитель,Потомок,Название родителя,Название потомка
+total,uk_ireland,Все продажи товара,UK и Ирландия
+total,other_markets,Все продажи товара,Остальные рынки
+uk_ireland,uk,UK и Ирландия,Великобритания
+uk_ireland,ireland,UK и Ирландия,Ирландия
+other_markets,france,Остальные рынки,Франция
+other_markets,germany,Остальные рынки,Германия
+other_markets,other,Остальные рынки,Другие страны

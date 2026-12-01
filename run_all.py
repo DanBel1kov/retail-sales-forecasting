@@ -4,7 +4,8 @@ import nbformat
 from nbclient import NotebookClient
 
 root = Path(__file__).resolve().parent
-for name in ['01_analysis.ipynb', '02_forecasting.ipynb']:
+names = sys.argv[1:] or ['01_analysis.ipynb', '02_forecasting.ipynb', '03_hierarchy.ipynb']
+for name in names:
     print(f'Выполняется {name}', flush=True)
     notebook = nbformat.read(root / name, as_version=4)
     client = NotebookClient(notebook, timeout=600, kernel_name='python3',
@@ -12,4 +13,4 @@ for name in ['01_analysis.ipynb', '02_forecasting.ipynb']:
     client.execute()
     nbformat.write(notebook, root / name)
     print(f'Готово: {name}', flush=True)
-print('Оба ноутбука выполнены без ошибок.', flush=True)
+print('Выбранные ноутбуки выполнены без ошибок.', flush=True)

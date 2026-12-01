@@ -1,0 +1,9 @@
+node,uk,ireland,france,germany,other
+total,1.0,1.0,1.0,1.0,1.0
+uk_ireland,1.0,1.0,0.0,0.0,0.0
+other_markets,0.0,0.0,1.0,1.0,1.0
+uk,1.0,0.0,0.0,0.0,0.0
+ireland,0.0,1.0,0.0,0.0,0.0
+france,0.0,0.0,1.0,0.0,0.0
+germany,0.0,0.0,0.0,1.0,0.0
+other,0.0,0.0,0.0,0.0,1.0
