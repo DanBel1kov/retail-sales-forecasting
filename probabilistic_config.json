@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "context": 56,
+  "horizon": 14,
+  "validation_days": 28,
+  "test_days": 42,
+  "min_active_train_days": 10,
+  "group_zero_thresholds": [
+    0.5,
+    0.8
+  ],
+  "train_stride": 3,
+  "hidden_candidates": [
+    64,
+    128
+  ],
+  "epochs": 15,
+  "batch_size": 512,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "threads": 4
+}

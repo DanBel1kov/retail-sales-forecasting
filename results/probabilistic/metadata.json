@@ -1,0 +1,44 @@
+{
+  "config": {
+    "seed": 42,
+    "context": 56,
+    "horizon": 14,
+    "validation_days": 28,
+    "test_days": 42,
+    "min_active_train_days": 10,
+    "group_zero_thresholds": [
+      0.5,
+      0.8
+    ],
+    "train_stride": 3,
+    "hidden_candidates": [
+      64,
+      128
+    ],
+    "epochs": 15,
+    "batch_size": 512,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "quantiles": [
+      0.1,
+      0.5,
+      0.9
+    ],
+    "threads": 4
+  },
+  "selected": {
+    "hidden": 64,
+    "epoch": 13,
+    "validation_pinball": 2.1872326908331505,
+    "training_windows": 194732,
+    "inputs": 211
+  },
+  "source_sha256": "43465a06f2ccf7c8b5bd2892bc7defb52f97487934fe93b16ae4c3936424676d",
+  "examples": {
+    "Регулярные": "22730",
+    "Умеренные": "22952",
+    "Редкие": "21377"
+  },
+  "torch_version": "2.15.0",
+  "device": "cpu"
+}
