@@ -1,0 +1,63 @@
+{
+  "config": {
+    "seed": 42,
+    "moving_average_candidates": [
+      7,
+      15,
+      25
+    ],
+    "epochs": 15,
+    "batch_size": 1024,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 5.0,
+    "threads": 4,
+    "bias_shift": 0.25,
+    "loss": "scaled_MSE"
+  },
+  "inherited_config": {
+    "seed": 42,
+    "context": 56,
+    "horizon": 14,
+    "validation_days": 28,
+    "test_days": 42,
+    "min_active_train_days": 10,
+    "group_zero_thresholds": [
+      0.5,
+      0.8
+    ],
+    "train_stride": 3,
+    "hidden_candidates": [
+      64,
+      128
+    ],
+    "epochs": 15,
+    "batch_size": 512,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "quantiles": [
+      0.1,
+      0.5,
+      0.9
+    ],
+    "threads": 4
+  },
+  "selected": {
+    "kernel": 15,
+    "epoch": 12,
+    "validation_MAE": 7.946879763569813,
+    "training_windows": 194732
+  },
+  "source_hashes": {
+    "data/processed/probabilistic/panel.csv.gz": "129aa1180fa0aae929702224451f31a5e3d468c5c9e2f79189de036e7eb9f866",
+    "data/processed/probabilistic/products.csv": "4ed36551399ec317290f418aa505a656c95e973943ce17c00733e2fb10788dce",
+    "results/probabilistic/origins.csv": "51439c96bf33446b047da4e6359bb337cdf111000f3231ed8d96bd54ef9a59f9"
+  },
+  "examples": {
+    "Регулярные": "22730",
+    "Умеренные": "22952",
+    "Редкие": "21377"
+  },
+  "torch_version": "2.15.0",
+  "device": "cpu"
+}

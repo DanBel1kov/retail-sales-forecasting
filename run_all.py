@@ -4,7 +4,7 @@ import nbformat
 from nbclient import NotebookClient
 
 root = Path(__file__).resolve().parent
-names = sys.argv[1:] or ['01_analysis.ipynb', '02_forecasting.ipynb', '03_hierarchy.ipynb', '04_probabilistic.ipynb']
+names = sys.argv[1:] or ['01_analysis.ipynb', '02_forecasting.ipynb', '03_hierarchy.ipynb', '04_probabilistic.ipynb', '05_interpretation.ipynb']
 for name in names:
     print(f'Выполняется {name}', flush=True)
     notebook = nbformat.read(root / name, as_version=4)

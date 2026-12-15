@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "moving_average_candidates": [
+    7,
+    15,
+    25
+  ],
+  "epochs": 15,
+  "batch_size": 1024,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip": 5.0,
+  "threads": 4,
+  "bias_shift": 0.25,
+  "loss": "scaled_MSE"
+}
